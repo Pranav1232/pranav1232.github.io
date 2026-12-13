@@ -1,0 +1,7 @@
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.pranav1232.twa",
+        "sha256_cert_fingerprints": ["4A:69:45:A2:CF:A2:CD:ED:4A:9D:58:7B:E2:66:D7:B9:17:B1:25:56:3A:20:11:88:97:E0:68:94:97:BA:19:29"]
+      }
+    }]
